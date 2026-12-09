@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kuruvaJayanth/DSA-Problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/kuruvaJayanth/DSA-Problems/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/kuruvaJayanth/DSA-Problems/tree/master/0189-rotate-array) |
+| [0200-number-of-islands](https://github.com/kuruvaJayanth/DSA-Problems/tree/master/0200-number-of-islands) |
 | [0268-missing-number](https://github.com/kuruvaJayanth/DSA-Problems/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/kuruvaJayanth/DSA-Problems/tree/master/0283-move-zeroes) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/kuruvaJayanth/DSA-Problems/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -157,13 +158,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/kuruvaJayanth/DSA-Problems/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/kuruvaJayanth/DSA-Problems/tree/master/0733-flood-fill) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/kuruvaJayanth/DSA-Problems/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/kuruvaJayanth/DSA-Problems/tree/master/0733-flood-fill) |
 ## Matrix
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/kuruvaJayanth/DSA-Problems/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/kuruvaJayanth/DSA-Problems/tree/master/0733-flood-fill) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/kuruvaJayanth/DSA-Problems/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
