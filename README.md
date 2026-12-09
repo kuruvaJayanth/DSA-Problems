@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/kuruvaJayanth/DSA-Problems/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0485-max-consecutive-ones](https://github.com/kuruvaJayanth/DSA-Problems/tree/master/0485-max-consecutive-ones) |
 | [0643-maximum-average-subarray-i](https://github.com/kuruvaJayanth/DSA-Problems/tree/master/0643-maximum-average-subarray-i) |
+| [0733-flood-fill](https://github.com/kuruvaJayanth/DSA-Problems/tree/master/0733-flood-fill) |
 | [0977-squares-of-a-sorted-array](https://github.com/kuruvaJayanth/DSA-Problems/tree/master/0977-squares-of-a-sorted-array) |
 | [1191-k-concatenation-maximum-sum](https://github.com/kuruvaJayanth/DSA-Problems/tree/master/1191-k-concatenation-maximum-sum) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/kuruvaJayanth/DSA-Problems/tree/master/1752-check-if-array-is-sorted-and-rotated) |
@@ -153,4 +154,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/kuruvaJayanth/DSA-Problems/tree/master/0021-merge-two-sorted-lists) |
+## Depth-First Search
+|  |
+| ------- |
+| [0733-flood-fill](https://github.com/kuruvaJayanth/DSA-Problems/tree/master/0733-flood-fill) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0733-flood-fill](https://github.com/kuruvaJayanth/DSA-Problems/tree/master/0733-flood-fill) |
+## Matrix
+|  |
+| ------- |
+| [0733-flood-fill](https://github.com/kuruvaJayanth/DSA-Problems/tree/master/0733-flood-fill) |
 <!---LeetCode Topics End-->
