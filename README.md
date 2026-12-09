@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/kuruvaJayanth/DSA-Problems/tree/master/0232-implement-queue-using-stacks) |
 | [1021-remove-outermost-parentheses](https://github.com/kuruvaJayanth/DSA-Problems/tree/master/1021-remove-outermost-parentheses) |
 ## Bracket Sequences
 |  |
@@ -134,4 +135,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/kuruvaJayanth/DSA-Problems/tree/master/0152-maximum-product-subarray) |
 | [0392-is-subsequence](https://github.com/kuruvaJayanth/DSA-Problems/tree/master/0392-is-subsequence) |
 | [1191-k-concatenation-maximum-sum](https://github.com/kuruvaJayanth/DSA-Problems/tree/master/1191-k-concatenation-maximum-sum) |
+## Design
+|  |
+| ------- |
+| [0232-implement-queue-using-stacks](https://github.com/kuruvaJayanth/DSA-Problems/tree/master/0232-implement-queue-using-stacks) |
+## Queue
+|  |
+| ------- |
+| [0232-implement-queue-using-stacks](https://github.com/kuruvaJayanth/DSA-Problems/tree/master/0232-implement-queue-using-stacks) |
 <!---LeetCode Topics End-->
